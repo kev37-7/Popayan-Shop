@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Estilos base */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #F8F4E3; /* urban-cream */
+  color: #191919; /* urban-black */
+}
+
+/* Componentes personalizados */
+@layer components {
+  .btn-dama {
+    @apply bg-urban-pink text-white px-6 py-3 rounded-lg font-medium 
+           hover:bg-urban-pink/90 transition-colors duration-200;
+  }
+  
+  .btn-caballero {
+    @apply bg-urban-coral text-white px-6 py-3 rounded-lg font-medium 
+           hover:bg-urban-coral/90 transition-colors duration-200;
+  }
+}
